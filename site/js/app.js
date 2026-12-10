@@ -92,7 +92,8 @@ function renderFooter() {
   // aprsagent.com ailesinin ortak alt bilgisi: araçlar satırı (bu site işaretli), sitenin satırı, yasal not
   const tools = [["https://aprsagent.com/", "aprsagent.com"], ["https://coax.aprsagent.com/", t("fam_coax"), true],
     ["https://repeaters.aprsagent.com/", t("fam_rep")], ["https://sinav.aprsagent.com/", t("fam_exam")],
-    ["https://contacts.aprsagent.com/", t("fam_contacts")]];
+    ["https://contacts.aprsagent.com/", t("fam_contacts")],
+    ["https://qsoready.aprsagent.com/", "QSO Ready"]];
   foot.innerHTML = `<div class="wrap">` +
     `<nav class="fam-tools" aria-label="${t("fam_tools")}"><b>${t("fam_tools")}</b>` +
     tools.map(([u, l, me]) => `<a href="${u}"${me ? ' aria-current="page"' : ""}>${l}</a>`).join("") + `</nav>` +
